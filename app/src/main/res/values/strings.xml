@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stoic Daily</string>
+    <string name="widget_name">Stoic Daily Quotes &amp; Hadiths</string>
+    <string name="widget_description">A quiet quote or hadith for focus, patience and calm. Updates throughout the day.</string>
+    <string name="widget_refresh">NEW</string>
+    <string name="widget_refresh_description">Show another reflection</string>
+    <string name="widget_edit">EDIT</string>
+    <string name="widget_edit_description">Edit widget style</string>
+    <string name="widget_save_description">Save or remove this reflection</string>
+    <string name="widget_save_empty">♡</string>
+    <string name="widget_save_filled">♥</string>
+    <string name="widget_quote_mark">“</string>
+    <string name="widget_default_author">— Prophet Muhammad ﷺ</string>
+    <string name="widget_default_category">HADITH · KINDNESS</string>
+    <string name="widget_default_hijri">HIJRI DATE</string>
+    <string name="shortcut_journal_short">My Journal</string>
+    <string name="shortcut_journal_long">Write or revisit a personal reflection</string>
+    <string name="shortcut_wallpaper_short">Wallpaper Studio</string>
+    <string name="shortcut_wallpaper_long">Turn a reflection into a wallpaper</string>
+    <string name="shortcut_saved_short">Saved</string>
+    <string name="shortcut_saved_long">Open your saved reflections</string>
+</resources>

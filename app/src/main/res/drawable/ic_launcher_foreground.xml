@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stoic Daily brand mark: a gold architectural arch (Stoic column + Islamic arch)
+     with a focus dot beneath. Drawn as a vector so it stays crisp at every icon
+     size and works as an adaptive-icon foreground, monochrome, and splash icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Arch outline: gold, round caps -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32,72 L32,38 C32,30 40,22 48,22 L60,22 C68,22 76,30 76,38 L76,72" />
+    <!-- Focus dot beneath the arch -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,84m-6,0a6,6 0,1,0,12,0a6,6 0,1,0,-12,0" />
+</vector>

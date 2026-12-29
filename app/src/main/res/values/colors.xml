@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold">#D4AF37</color>
+    <color name="ink">#0B0B0D</color>
+    <color name="ivory">#F4EBDD</color>
+    <color name="muted">#A9A39A</color>
+    <color name="ic_launcher_background">#0E0E10</color>
+
+    <color name="widget_midnight_surface">#18181C</color>
+    <color name="widget_midnight_quote">#F4EBDD</color>
+    <color name="widget_midnight_author">#D4AF37</color>
+    <color name="widget_midnight_label">#A9A39A</color>
+    <color name="widget_midnight_category">#D4AF37</color>
+
+    <color name="widget_ivory_surface">#FBF6EC</color>
+    <color name="widget_ivory_quote">#2B2418</color>
+    <color name="widget_ivory_author">#8A6D2F</color>
+    <color name="widget_ivory_label">#6B6254</color>
+    <color name="widget_ivory_category">#8A6D2F</color>
+
+    <color name="widget_slate_surface">#243447</color>
+    <color name="widget_slate_quote">#E2E8F0</color>
+    <color name="widget_slate_author">#94A3B8</color>
+    <color name="widget_slate_label">#64748B</color>
+    <color name="widget_slate_category">#94A3B8</color>
+
+    <color name="widget_forest_surface">#1B3325</color>
+    <color name="widget_forest_quote">#E8F0E4</color>
+    <color name="widget_forest_author">#C9A227</color>
+    <color name="widget_forest_label">#8FA58F</color>
+    <color name="widget_forest_category">#C9A227</color>
+
+    <color name="widget_ocean_surface">#0B2635</color>
+    <color name="widget_ocean_quote">#E8F7F4</color>
+    <color name="widget_ocean_author">#7DD3C7</color>
+    <color name="widget_ocean_label">#6E9FA3</color>
+    <color name="widget_ocean_category">#7DD3C7</color>
+
+    <color name="widget_aurora_surface">#19142B</color>
+    <color name="widget_aurora_quote">#F2ECFF</color>
+    <color name="widget_aurora_author">#C4B5FD</color>
+    <color name="widget_aurora_label">#8D7EAE</color>
+    <color name="widget_aurora_category">#7DD3C7</color>
+
+    <color name="widget_desert_surface">#2B1D16</color>
+    <color name="widget_desert_quote">#F8E9D4</color>
+    <color name="widget_desert_author">#E3AE73</color>
+    <color name="widget_desert_label">#B08A6A</color>
+    <color name="widget_desert_category">#E3AE73</color>
+
+    <color name="widget_rose_surface">#2A151E</color>
+    <color name="widget_rose_quote">#FCEAF0</color>
+    <color name="widget_rose_author">#F1A9C0</color>
+    <color name="widget_rose_label">#B47E90</color>
+    <color name="widget_rose_category">#F1A9C0</color>
+
+    <color name="widget_custom_quote">#FFF8EC</color>
+    <color name="widget_custom_author">#F1D18A</color>
+    <color name="widget_custom_label">#E8D9B8</color>
+    <color name="widget_custom_category">#F1D18A</color>
+</resources>

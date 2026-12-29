@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="journal"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_journal_short"
+        android:shortcutLongLabel="@string/shortcut_journal_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.stoicdaily.app"
+            android:targetClass="com.stoicdaily.app.MainActivity">
+            <extra
+                android:name="com.stoicdaily.app.OPEN_JOURNAL"
+                android:value="true" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="wallpaper"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_wallpaper_short"
+        android:shortcutLongLabel="@string/shortcut_wallpaper_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.stoicdaily.app"
+            android:targetClass="com.stoicdaily.app.MainActivity">
+            <extra
+                android:name="com.stoicdaily.app.OPEN_WALLPAPER"
+                android:value="true" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="saved"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_saved_short"
+        android:shortcutLongLabel="@string/shortcut_saved_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.stoicdaily.app"
+            android:targetClass="com.stoicdaily.app.MainActivity">
+            <extra
+                android:name="com.stoicdaily.app.OPEN_SAVED"
+                android:value="true" />
+        </intent>
+    </shortcut>
+
+</shortcuts>
