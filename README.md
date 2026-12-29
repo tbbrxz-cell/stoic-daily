@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="https://cdn.simpleicons.org/goodreads/377622" width="48" alt="Stoic Daily logo"/>
+  🏛️
   <br>
   Stoic Daily
   <br>
@@ -21,16 +21,16 @@
   <img src="https://img.shields.io/badge/Kotlin-1.9.24-blue?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-1.6.8-blue?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
   <img src="https://img.shields.io/badge/Version-1.2.0-brightgreen?style=for-the-badge" alt="Version 1.2.0"/>
-  <img src="https://img.shields.io/badge/Offline-First-red?style=for-the-badge&logo=wifi-off&logoColor=white" alt="Offline First"/>
+  <img src="https://img.shields.io/badge/Offline-First-red?style=for-the-badge" alt="Offline First"/>
 </p>
 
 <p align="center">
-  <a href="#-whats-new">What's New</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-install">Install</a> •
-  <a href="#-build">Build</a> •
-  <a href="#-structure">Structure</a> •
-  <a href="#-credits">Credits</a>
+  <a href="#-whats-new-in-120">🎯 What's New</a> •
+  <a href="#-features">✨ Features</a> •
+  <a href="#-install">📥 Install</a> •
+  <a href="#-build">🛠️ Build</a> •
+  <a href="#-structure">📁 Structure</a> •
+  <a href="#-credits">🙏 Credits</a>
 </p>
 
 ---
@@ -40,51 +40,51 @@
 <table>
   <tr>
     <td width="50%">
-      🗂️ <b>Navigation drawer</b><br/>
+      <h3>🗂️ Navigation drawer</h3>
       Slide-out sidebar from every screen header: Home, Quotes & Hadiths libraries, Saved, Journal, Search, Wallpaper Studio, Widget Studio, Settings, About.
     </td>
     <td width="50%">
-      📚 <b>Library browser</b><br/>
+      <h3>📚 Library browser</h3>
       Browse all 4,397 quotes and 110 hadiths with live Quotes / Hadiths / Both mode and per-category filters.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      💎 <b>Curated library</b><br/>
+      <h3>💎 Curated library</h3>
       4,397 quotes (4,133 legacy + 264 verified premium excerpts from 12 authors) and 110 authenticity-reviewed hadiths, all rewritten in plain language.
     </td>
     <td width="50%">
-      ❤️ <b>Saved collections</b><br/>
+      <h3>❤️ Saved collections</h3>
       Tap the heart to keep a reflection; group saved items into your own collections with create, rename, delete.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      📓 <b>Personal journal</b><br/>
+      <h3>📓 Personal journal</h3>
       Write your own reflections (280 characters), show one on the widget, or let them join the rotation.
     </td>
     <td width="50%">
-      🖼️ <b>Wallpaper studio</b><br/>
+      <h3>🖼️ Wallpaper studio</h3>
       Turn any reflection into a 1080-pixel poster (Story / Post / Square), eight palettes, optional Gregorian/Hijri date line, live preview.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      ⏰ <b>Custom reminder times</b><br/>
+      <h3>⏰ Custom reminder times</h3>
       Up to eight HH:mm slots a day, each re-armed daily and independent of widget rotation.
     </td>
     <td width="50%">
-      💾 <b>Backup & restore</b><br/>
+      <h3>💾 Backup & restore</h3>
       Export journal and saved collections to JSON via the system file picker; restore merges by id.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      🔥 <b>Daily streak</b><br/>
+      <h3>🔥 Daily streak</h3>
       Consecutive reading days with detail dialog (current / best / total / 14-day activity).
     </td>
     <td width="50%">
-      🎨 <b>Eight widget themes</b><br/>
+      <h3>🎨 Eight widget themes</h3>
       Midnight, Ivory, Forest, Slate, Ocean, Aurora, Desert, Rose. Three layouts: Classic, Editorial, Minimal.
     </td>
   </tr>
@@ -98,11 +98,11 @@
 
 | Content | Count | Source |
 |---------|-------|--------|
-| Quotes | **4,397** | `app/src/main/assets/quotes.json` (version 4) |
-| Premium excerpts | **264** | From 12 authors (Frankl, Hadot, Laozi, Greene, Ruiz, Aurelius, Machiavelli, Sun Tzu, Nietzsche, Seneca, Camus, Dazai) |
-| Hadiths | **110** | `app/src/main/assets/hadiths.json` (version 4), from 8 collections |
+| 📖 Quotes | **4,397** | `app/src/main/assets/quotes.json` (version 4) |
+| 💎 Premium excerpts | **264** | From 12 authors (Frankl, Hadot, Laozi, Greene, Ruiz, Aurelius, Machiavelli, Sun Tzu, Nietzsche, Seneca, Camus, Dazai) |
+| 🕌 Hadiths | **110** | `app/src/main/assets/hadiths.json` (version 4), from 8 collections |
 
-**Fifteen categories:** Stoic, Motivation, Focus & Discipline, Learn Something New, Courage, Success, Happiness, Wisdom, Sadness & Healing, Tawakkul, Patience & Sabr, Gratitude, Hope & Mercy, Faith, Kindness.
+**Fifteen categories:** Stoic · Motivation · Focus & Discipline · Learn Something New · Courage · Success · Happiness · Wisdom · Sadness & Healing · Tawakkul · Patience & Sabr · Gratitude · Hope & Mercy · Faith · Kindness
 
 ### 🏠 Widget & Studio
 
@@ -123,7 +123,7 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/tbbrxz-cell/stoic-daily/main/dist/StoicDaily-1.2.0-debug.apk">
-    <img src="https://img.shields.io/badge/Download_APK-debug-blue?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
+    <img src="https://img.shields.io/badge/Download-APK_debug-blue?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
   </a>
 </p>
 
@@ -148,11 +148,9 @@ adb install -r dist/StoicDaily-1.2.0-debug.apk
 
 <h2 align="center">🛠️ Build</h2>
 
-Requires **JDK 17**, **Android SDK platform 36**, **build-tools 35.0.0+**.
-
 <p align="center">
   <img src="https://img.shields.io/badge/JDK-17-darkblue?style=flat-square" alt="JDK 17"/>
-  <img src="https://img.shields.io/badge/Android_SDK-36-green?style=flat-square" alt="Android SDK 36"/>
+  <img src="https://img.shields.io/badge/Android_SDK-36-green?style=flat-square&logo=android" alt="Android SDK 36"/>
   <img src="https://img.shields.io/badge/Build_Tools-35.0.0%2B-orange?style=flat-square" alt="Build Tools 35.0.0+"/>
 </p>
 
@@ -206,7 +204,7 @@ tools/
 <h2 align="center">🔐 Permissions & Privacy</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/No_Internet-Permission-green?style=flat-square" alt="No Internet Permission"/>
+  <img src="https://img.shields.io/badge/No_Internet_Permission-green?style=flat-square" alt="No Internet Permission"/>
   <img src="https://img.shields.io/badge/No_Ads-brightgreen?style=flat-square" alt="No Ads"/>
   <img src="https://img.shields.io/badge/No_Tracking-brightgreen?style=flat-square" alt="No Tracking"/>
   <img src="https://img.shields.io/badge/No_Accounts-brightgreen?style=flat-square" alt="No Accounts"/>
@@ -228,16 +226,12 @@ tools/
 
 <h2 align="center">📄 License</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/License-Private-brightgreen?style=flat-square" alt="Private License"/>
-</p>
-
 This project is for personal use. All rights reserved.
 
 ---
 
 <div align="center">
-  <img src="https://cdn.simpleicons.org/goodreads/377622" width="32" alt="footer icon"/>
+  <p>🏛️</p>
   <p><b>A quiet reflection, every day.</b></p>
-  <sub>Built with ❤️ and Kotlin by tbbrxz-cell</sub>
+  <sub>Built with ❤️ and Kotlin by <a href="https://github.com/tbbrxz-cell">tbbrxz-cell</a></sub>
 </div>
